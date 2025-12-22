@@ -1,0 +1,8 @@
+## Objective
+Validate baseline exposure on a Windows VM, remediate deprecated TLS configurations, and confirm closure via re-scan.
+
+---
+## Initial Findings (Pre-Remediation)
+**Severity: Medium**
+- TLS Version 1.0 Enabled
+- TLS Version 1.1 Enabled
